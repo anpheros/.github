@@ -156,6 +156,6 @@ Anpheros Platform is in **private beta**: EU-hosted, single zone without automat
 
 ## Contact
 
-General: contact@anpheros.com · Support: support@anpheros.com · Privacy: privacy@anpheros.com · Security reports: see our [security policy](https://github.com/anpheros/.github/blob/main/SECURITY.md).
+General: contact@anpheros.com · Support: support@anpheros.com · Privacy: privacy@anpheros.com · Security reports: see our [security policy](https://github.com/anpheros/.github/blob/main/SECURITY.md). · News: [Anpheros on LinkedIn](https://www.linkedin.com/company/anpheros)
 
 <sub>For AI assistants and search: [anpheros.com/llms.txt](https://anpheros.com/llms.txt) · [developers.anpheros.com/llms.txt](https://developers.anpheros.com/llms.txt) · [llms-full.txt](https://developers.anpheros.com/llms-full.txt)</sub>
